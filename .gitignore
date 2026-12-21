@@ -6,5 +6,5 @@ __pycache__/
 build/
 dist/
 
-# EPA downloads: fetched by `pwsrisk fetch`
+# EPA downloads: created when the experiments are run
 /data/

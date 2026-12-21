@@ -75,7 +75,7 @@ seven.
 | Rule: rank by quarters in violation | 0.857 | 0.834 | 22.6% | 44.9% | 59.9% |
 | Rule: violated in the last year | 0.800 | 0.688 | 17.2% | 34.5% | 51.7% |
 
-Held-out AUC by state ranges from 0.82 (Mississippi) to 0.93 (Louisiana, New
+Held-out AUC by state ranges from 0.81 (Mississippi) to 0.93 (Louisiana, New
 Mexico, Oklahoma) for the transparent model.
 
 **1. Transparency costs almost nothing here.** The black-box benchmark leads
@@ -128,7 +128,7 @@ model whose purpose is to be explained, that trade is not close.
   between these states. Other states record and report violations
   differently.
 - **Violations are what was recorded.** A state that inspects more finds
-  more. The base rate runs from 25 percent (North Carolina, Mississippi) to
+  more. The base rate runs from 25 percent (North Carolina) and 26 percent (Mississippi) to
   71 percent (Oklahoma), which reflects reporting practice as much as water
   quality.
 - **Not severity-weighted.** A late monitoring report and an exceedance of a
@@ -141,7 +141,7 @@ model whose purpose is to be explained, that trade is not close.
 
 ```bash
 pip install -e ".[dev]"
-pytest                                   # 11 tests, offline
+pytest                                   # 12 tests, offline
 python experiments/run_all.py            # downloads ECHO records, reproduces everything above
 
 pwsrisk evaluate --states TX LA OK AR
@@ -156,6 +156,12 @@ Online, Safe Drinking Water Act web services.
 <https://echo.epa.gov/tools/web-services>
 
 ECHO data are public. This project is not affiliated with or endorsed by EPA.
+
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
 
 ## License
 
